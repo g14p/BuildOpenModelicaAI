@@ -1,7 +1,7 @@
 {
   description = "OpenModelica 1.27.2 built from source for NixOS";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
   outputs = {
     self,

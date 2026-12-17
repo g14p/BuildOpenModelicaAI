@@ -65,6 +65,9 @@ stdenv.mkDerivation (finalAttrs: {
 
     # Fix /bin/bash, /usr/bin/env ... in helper scripts
     patchShebangs --build .
+
+    sed -i '1i #include <QFileInfo>' OMEdit/OMEditLIB/CrashReport/CrashReportDialog.cpp
+
   '';
 
   nativeBuildInputs =
